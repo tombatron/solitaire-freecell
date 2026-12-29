@@ -29,3 +29,7 @@ node tools/find-winnable.js 1 8000 3000 winnable.json
 ```
 
 It searches each deal playing draw three and replays every win through the page's own rules. A deal missing from the list isn't necessarily unwinnable, because the search stops early on hard ones.
+
+## License
+
+[MIT](LICENSE)
